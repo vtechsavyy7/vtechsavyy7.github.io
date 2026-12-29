@@ -1,5 +1,5 @@
 ## Random Variable: 
-A random variable is defined as a function that assigns a real number to each possible outcome in the sample space of a random experiment. It provides a way toquantify the outcomes of the experiment and allows us to analyze and model random phenomena mathematically.
+A random variable is defined as a function that assigns a real number to each possible outcome in the sample space of a random experiment. It provides a way to quantify the outcomes of the experiment and allows us to analyze and model random phenomena mathematically.
 
 If $S$ is the sample space of a random experiment and $\tau$ is an outcome in $S$, then a random variable $X$ is a function that maps each outcome $\tau$ to a real number $X(\tau)$. The set of all possible values that the random variable can take is called the *range* or *support* of the random variable.
 
