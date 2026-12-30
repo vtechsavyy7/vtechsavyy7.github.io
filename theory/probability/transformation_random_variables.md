@@ -1,14 +1,3 @@
-# Vector Random Variables:
-
-## Joint CDF, PMF and PDF
-
-- TODO: Work through a few examples here. 
-
-## Marginal and Conditional Distributions
-
-- TODO: Work through the Joint Gaussian distribution and derive the marginal and conditional distributions from it.
-- TODO: Work through a few more examples.
-
 ## Generral Transformation of 2-D Random Variables
 
 ### Setup & Assumptions:
